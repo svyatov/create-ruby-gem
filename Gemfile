@@ -10,7 +10,7 @@ gem 'rake', '13.4.2'
 
 gem 'rspec', '= 3.13.2'
 
-gem 'rubocop', '1.92.3'
+gem 'rubocop', '1.93.0'
 
 gem 'simplecov', '~> 1.2', require: false
 gem 'yard', '~> 0.9'
